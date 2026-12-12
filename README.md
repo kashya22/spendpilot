@@ -1,17 +1,29 @@
 
-# SpendPilot
+
+<div align="center">
+
+# 💳 SpendPilot
 
 ### Business Expense Management with MCP Integration
 
-SpendPilot is a full-stack business expense management platform designed to simplify expense tracking, budget monitoring, and approval workflows for small and medium-sized businesses.
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Enabled-8B5CF6?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-Integrated-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-The platform integrates with external AI assistants through the Model Context Protocol (MCP), enabling conversational expense creation while maintaining human control over financial decisions.
+**Track smarter. Spend better. Stay in control.**
 
-## Live Demo
+[🌐 Live Demo](https://spendpilot-gules-one.vercel.app) |
+[💻 Source Code](https://github.com/kashya22/spendpilot)
 
-- **Application:** https://spendpilot-gules-one.vercel.app
-- **Repository:** https://github.com/kashya22/spendpilot
-- **MCP Endpoint:** https://spendpilot-gules-one.vercel.app/api/mcp
+</div>
+
+---
+
 
 > Demo credentials and the authenticated MCP URL are provided privately to authorized evaluators.
 
